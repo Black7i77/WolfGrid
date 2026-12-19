@@ -12,7 +12,7 @@ trap 'rm -rf "$tmp"' EXIT
 app="$tmp/AppDir"
 mkdir -p "$app"
 cp "$BINARY" "$app/wolfgrid"
-cp -r assets wolfgrid.desktop README.md NOTICES.md "$app/"
+cp -r assets wolfgrid.desktop README.md LICENSE NOTICES.md "$app/"
 cp assets/wolfgrid.svg "$app/"
 ln -s wolfgrid.svg "$app/.DirIcon"
 if [ -n "${SDL_LIBRARY:-}" ]; then
