@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=WolfGrid
+Comment=Explore Linux system activity in a neon city
+Type=Application
+Exec=wolfgrid
+Icon=wolfgrid
+Terminal=false
+Categories=System;Monitor;
+StartupWMClass=wolfgrid

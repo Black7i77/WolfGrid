@@ -1,0 +1,6 @@
+*.AppImage binary
+*.ttf binary
+*.bmp binary
+*.jpg binary
+*.mp4 binary
+*.sh text eol=lf
