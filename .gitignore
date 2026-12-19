@@ -1,0 +1,9 @@
+/wolfgrid
+/checks
+/input-check
+/*.o
+/*.AppImage
+/*.mp4
+/city.png
+/squashfs-root/
+/downloads/*.AppImage
