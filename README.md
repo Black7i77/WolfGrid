@@ -104,4 +104,6 @@ See [NOTICES.md](NOTICES.md) for dependencies and the prebuilt package configura
 
 ## Licence
 
-WolfGrid’s original code is licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). Third-party components retain their own licences. See [NOTICES.md](NOTICES.md) for details.
+The [WolfGrid Non-Commercial Licence 1.0](LICENSE) allows free personal and educational use, modification and sharing for non-commercial purposes. Keep the notices, credit the project and identify changes. Selling copies or using WolfGrid commercially requires prior written permission. This is a source-available licence.
+
+These terms apply upon adoption as described in the licence. They do not revoke earlier grants. For the previous GPL-3.0-only terms, see the [earlier licensing statement](https://github.com/Black7i77/WolfGrid/blob/501bc5dfef42ec064b501682a12373b2f3914cd5/README.md#licence). [Third-party components](NOTICES.md) retain their own licences.
