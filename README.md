@@ -101,3 +101,7 @@ RUNTIME=/path/to/runtime-x86_64 ./package.sh
 ```
 
 See [NOTICES.md](NOTICES.md) for dependencies and the prebuilt package configuration.
+
+## Licence
+
+WolfGrid’s original code is licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). Third-party components retain their own licences. See [NOTICES.md](NOTICES.md) for details.
