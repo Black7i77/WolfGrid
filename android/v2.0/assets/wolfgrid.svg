@@ -1,0 +1,14 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<rect x="5" y="5" width="246" height="246" rx="54" fill="#0b132c" stroke="#2a5382" stroke-width="4"/>
+<g transform="translate(15 15) scale(5.65)">
+<g id="left">
+<path d="M1 2L5 18L14 12Z" fill="#59f3ff"/>
+<path d="M1 2L10 12L6 14Z" fill="#c3feff"/>
+<path d="M3 20L15 13L18 33Z" fill="#45c9f3"/>
+<path d="M15 13L20 10L18 33Z" fill="#5af4fa"/>
+<path d="M5 24L16 32L19 38Z" fill="#5af4fa"/>
+<path d="M8 19L15 21L16 26Z" fill="#0b132c"/>
+</g><use xlink:href="#left" transform="translate(40 0) scale(-1 1)"/>
+<path d="M15 13L25 13L20 28Z" fill="#b1ffff"/>
+<path d="M16 29L24 29L20 34Z" fill="#f4f7ff"/>
+</g></svg>

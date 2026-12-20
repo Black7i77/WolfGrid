@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file: data:">
+<title>WolfGrid</title><link rel="stylesheet" href="city.css"></head>
+<body>
+<main id="stage"><canvas id="world" aria-label="WolfGrid 3D city"></canvas><div id="tags"></div></main>
+<header><div id="brand"><img src="mark.svg" alt="">WOLF<b>GRID</b></div>
+<div id="status">STARTING</div>
+<button class="round" id="pause" aria-label="Pause"></button><button class="round" id="options" aria-label="City settings"></button></header>
+<nav id="views"><button data-mode="sky">Skyline</button><button data-mode="air">Aerial</button><button data-mode="tour">Tour</button></nav>
+<div id="notice" role="status" hidden></div>
+<footer><div class="strip"><h1>Device pulse</h1><button id="list">Towers</button></div><div id="cells"></div></footer>
+<div id="shade" hidden></div>
+<aside id="sheet" hidden role="dialog" aria-modal="true"><div id="title"><h2></h2><button id="close" class="round" aria-label="Close"></button></div>
+<div id="content"></div></aside>
+<script src="geometry.js"></script><script src="shaders.js"></script><script src="engine.js"></script><script src="app.js"></script>
+</body></html>

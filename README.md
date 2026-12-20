@@ -1,5 +1,17 @@
 # WolfGrid
 
+Watch your device as a neon waterfront city. Choose **[Android](android/)** for the mobile dashboard or **[Linux](#linux-desktop)** for the desktop process monitor.
+
+## Android
+
+[**Download WolfGrid Mobile 2.0 APK**](https://github.com/Black7i77/WolfGrid/raw/refs/heads/main/android/downloads/WolfGrid-Mobile-v2.0.apk) · [**Download 1.0 APK**](https://github.com/Black7i77/WolfGrid/raw/refs/heads/main/android/downloads/WolfGrid-Mobile-v1.0.apk) · [Source and previews](android/) · [SHA-256 checksums](android/downloads/SHA256SUMS)
+
+Tap a tower to inspect a reading, pinch to zoom or take a guided flight. Version 2.0 adds Shadow the cyberwolf, rain, storms, a local day and night cycle and an optional live wallpaper. The two Android versions can be installed side by side.
+
+<a href="android/"><img src="android/previews/WolfGrid-Night.jpg" width="340" alt="Shadow overlooking the moonlit Android skyline in WolfGrid 2.0"></a>
+
+## Linux desktop
+
 WolfGrid turns a Linux desktop’s CPU, memory and network activity into a live 3D city. Click a tower to inspect a process group, or press **3** to take a tour. All monitoring runs locally.
 
 [Download WolfGrid 0.1 for Linux x86-64](https://github.com/Black7i77/WolfGrid/releases/download/v0.1/WolfGrid-v0.1-x86_64.AppImage) · [20-second preview](https://github.com/Black7i77/WolfGrid/releases/download/v0.1/WolfGrid-Preview.mp4) · [Checksums](downloads/SHA256SUMS) · [Build from source](#build-from-source)
